@@ -7,7 +7,7 @@ Furthmore, vss allow you to 'Listen' to variables changes, avoiding the need to 
 Vss also can be used as a simple key-value storage. Vss store data in an nested way, like a giant JSON structure. You can even get all data structure of an app in a single request.
 
 ## May I have some example?
-Of course.
+Of course. Lets see how to do some things with VSS (using its HTTP api).
 
 Run the vss:
 ```bash
