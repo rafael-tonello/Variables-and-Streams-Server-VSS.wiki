@@ -1,15 +1,15 @@
 # Get Started with a simple FAQ
-## What is vss?
+## What is VSS?
 
-Vss is an acronim to Var Stream Server. It is a server of variables, a central place where system can store, get and share states. It allow you to set and get variables using simple requests (that can be done via HTTP or a custom protocol, named 'VSTP').
-Furthmore, vss allow you to 'Listen' to variables changes, avoiding the need to pull the server to get updates. It allow variables to work like streams of data (given the name of the server: Vss).
+VSS is an acronym to Var Stream Server. It is a server of variables, a central place where system can store, get and share states. It allow you to set and get variables using simple requests (that can be done via HTTP or a custom protocol, named 'VSTP').
+Furthermore, VSS allow you to 'Listen' to variables changes, avoiding the need to pull the server to get updates. It allow variables to work like streams of data (given the name of the server: VSS).
 
-Vss also can be used as a simple key-value storage. Vss store data in an nested way, like a giant JSON structure. You can even get all data structure of an app in a single request.
+VSS also can be used as a simple key-value storage. VSS store data in an nested way, like a giant JSON structure. You can even get all data structure of an app in a single request.
 
 ## May I have some example?
-Of course. Lets see how to do some things with VSS (using its HTTP api).
+Of course. Lets see how to do some things with VSS (using its HTTP API).
 
-Run the vss:
+Run the VSS:
 ```bash
 cd /path/to/vss
 ./vss &
