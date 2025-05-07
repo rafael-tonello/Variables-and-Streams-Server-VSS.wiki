@@ -1,0 +1,31 @@
+# Get Started with a simple FAQ
+## What is vss?
+
+Vss is an acronim to Var Stream Server. It is a server of variables, a central place where system can store, get and share states. It allow you to set and get variables using simple requests (that can be done via HTTP or a custom protocol, named 'VSTP').
+Furthmore, vss allow you to 'Listen' to variables changes, avoiding the need to pull the server to get updates. It allow variables to work like streams of data (given the name of the server: Vss).
+
+Vss also can be used as a simple key-value storage. Vss store data in an nested way, like a giant JSON structure. You can even get all data structure of an app in a single request.
+
+## May I have some example?
+Of course.
+
+Run the vss:
+```bash
+cd /path/to/vss
+./vss &
+```
+
+Set data
+```bash
+curl -X POST -d "my value" http://localhost:5024/path/to/my/variable
+```
+
+Get the data
+```bash
+curl http://localhost:5024/path/to/my/variable
+#output: {"_value":"my value"}
+```
+Note: In JSON results, all values will came in properties named '_value' because variables can hold its own value and children variables at same time.
+
+## How to listen/subscribe a variable?
+
