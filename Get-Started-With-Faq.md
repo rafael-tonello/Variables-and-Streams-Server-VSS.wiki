@@ -28,4 +28,7 @@ curl http://localhost:5024/path/to/my/variable
 Note: In JSON results, all values will came in properties named '_value' because variables can hold its own value and children variables at same time.
 
 ## How to listen/subscribe a variable?
-
+You can subscribe a variable via websocket
+```bash
+wscat -c ws://192.168.100.2:5024/path/to/my/variable
+```
